@@ -11,7 +11,7 @@
 | S.No. | Name | Roll Number |
 |---|---|---|
 | 1 | Lakshaya Chaudhary | 26CSU268 |
-| 2 | Shaksham Dixit | 26CSU198 |
+| 2 | Saksham Dixit | 26CSU198 |
 | 3 | Shaurya Saini | 26CSU255 |
 | 4 | M. Akshit | 26CSU263 |
 | 5 | Priyanshu Jain | 26CSU253 |
